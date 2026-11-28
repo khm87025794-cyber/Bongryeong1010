@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>封靈錄 · 무너진 봉령소</title>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c1712;--paper:#e8dcc2;--paper2:#f2e9d3;--red:#a3262a;--blue:#1f4e5f;--c:#a3262a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Nanum Myeongjo','Noto Serif KR',serif;background:var(--paper);color:var(--ink);line-height:1.85;word-break:keep-all}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.4;mix-blend-mode:multiply;
+background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8 .04' numOctaves='4'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .33 0 0 0 0 .2 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+.frame{position:fixed;inset:12px;border:1px solid var(--ink);z-index:5;pointer-events:none}
+.frame:after{content:"";position:absolute;inset:5px;border:1px solid var(--ink);opacity:.6}
+
+/* 대문 */
+.gate{position:fixed;inset:0;z-index:50;background:#120d0b;perspective:1800px;overflow:hidden;transition:opacity .8s 2.4s}
+.gate.open{opacity:0;pointer-events:none}
+.door{position:absolute;top:0;width:50%;height:100%;transition:transform 2.8s cubic-bezier(.7,0,.25,1);
+background:linear-gradient(90deg,transparent 48%,#1d100a 49% 51%,transparent 52%) 0 0/80px 100%,linear-gradient(#1d100a 2px,transparent 2px) 0 0/100% 80px,linear-gradient(#5b3620,#40240f);
+box-shadow:inset 0 0 0 14px #2a170c,inset 0 0 0 16px #8a6a3a,inset 0 0 80px #000}
+.dl{left:0;transform-origin:left}.dr{right:0;transform-origin:right}
+.door:after{content:"";position:absolute;top:50%;width:64px;height:64px;margin-top:-32px;border-radius:50%;border:6px solid #8a6a3a;background:#241309}
+.dl:after{right:30px}.dr:after{left:30px}
+.gate.open .dl{transform:rotateY(-110deg)}.gate.open .dr{transform:rotateY(110deg)}
+.gt{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;gap:34px;color:#e8dcc2;transition:opacity .5s}
+.gate.open .gt{opacity:0}
+.gt h1{writing-mode:vertical-rl;font-size:clamp(60px,12vw,110px);letter-spacing:.15em;font-weight:800}
+.gt p{writing-mode:vertical-rl;letter-spacing:.4em;font-size:18px}
+#enter{width:70px;height:70px;background:var(--red);color:#f6ecd6;border:3px double #f6ecd6;font:800 20px/1.2 inherit;font-family:inherit;cursor:pointer;writing-mode:vertical-rl
